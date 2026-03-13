@@ -1,16 +1,10 @@
 # flutter_cake_shop
 
-A new Flutter project.
+<kbd>
+<img width="250" alt="localhost_51715_(iPhone 14 Pro Max) (3)" src="https://github.com/user-attachments/assets/852ee00f-304c-4459-87d1-808933c6e1be" />
+</kbd>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-## Getting Started
+<kbd><img width="250" alt="localhost_51715_(iPhone 14 Pro Max)" src="https://github.com/user-attachments/assets/2c5d1326-0ee7-4ae8-b9cf-309a06f0837e" /></kbd>
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<kbd><img width="250" alt="localhost_51715_(iPhone 14 Pro Max) (2)" src="https://github.com/user-attachments/assets/496649eb-f99a-4f1f-8e61-b8b2e221e76a" /></kbd>
